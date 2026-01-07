@@ -1,0 +1,7 @@
+{
+  "$schema": "https://aka.ms/terminal-profiles-schema",
+  "profiles": {
+    "defaults": {},
+    "list": []
+  }
+}
